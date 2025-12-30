@@ -18,3 +18,9 @@ This project demonstrates basic GUI development, event-driven programming, and f
 ---
 
 ## 📂 Project Structure
+word-colour-game-python-gui/
+│
+├── color_typing_game.py
+├── scores.txt # Auto-created at runtime (ignored in Git)
+├── .gitignore
+└── README.md
